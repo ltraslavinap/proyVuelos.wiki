@@ -1,6 +1,6 @@
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | Deseo que en la aplicación permita al usuario seleccionar el país al que quiere viajar, donde posee 192 opciones para elegir. No obstante, como un plan de viajes tiene una fecha de inicio y fin de viaje, deben definirse las fechas para su validación (La duración del viaje puede establecerlo a partir de días, semanas, meses o años).                   | Laura | ltraslavinap |
+| RQ01 | Deseo que en la aplicación permita al usuario seleccionar el país al que quiere viajar, hora y fecha a la que quiera viajar, y asiento que desee en el vuela. Se deberá mostrar el costo a pagar teniendo en cuenta los ítems anteriores.                    | Laura | ltraslavinap |
 
 
 
