@@ -31,5 +31,3 @@ Programa de una única aerolínea que tiene determinado número de vuelos entre 
 
 
 
-### Proyecto Vuelos
-Espacio donde se encuentran varios proyectos que visualizan las diversas opciones de conexión a Bases de datos vía JDBC.
