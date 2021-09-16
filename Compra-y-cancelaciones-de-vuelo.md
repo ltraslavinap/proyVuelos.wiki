@@ -1,4 +1,4 @@
-**Requerimientos**
+###Requerimientos
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ01 | Deseo que la aplicación permita al usuario seleccionar el país al que quiera ir, hora y fecha a la que quiera viajar, y asiento que desee en el vuelo. Se deberá mostrar el costo total a pagar teniendo en cuenta los ítems anteriores.                     | Juan Esteban Bello| Laura Traslaviña |
