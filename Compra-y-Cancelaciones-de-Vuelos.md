@@ -8,12 +8,12 @@ Programa de una única aerolínea que tiene determinado número de vuelos entre 
 ### Requisitos
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | Registrar los datos personales del usuario (nombre, cédula, teléfono, correo).                     | Juan Esteban Bello| Laura Traslaviña |
-| RQ02 | Comprar tiquetes dependiendo de la disponibilidad                     | Juan Esteban Bello| Laura Traslaviña |
-| RQ03 | Cancelación de tiquetes                    | Juan Esteban Bello| Laura Traslaviña |
-| RQ04 | Adicionar reglas de cancelación                     | Juan Esteban Bello| Laura Traslaviña |
-| RQ05 | Reprogramar vuelo                     | Juan Esteban Bello| Laura Traslaviña |
-| RQ06 | Disponibilidad y selección del asiento                     | Juan Esteban Bello| Laura Traslaviña |
+| 1 | Registrar los datos personales del usuario (nombre, cédula, teléfono, correo).                     | Juan Esteban Bello| Laura Traslaviña |
+| 2 | Comprar tiquetes dependiendo de la disponibilidad de fechas, horas y asientos                     | Juan Esteban Bello| Laura Traslaviña |
+| 3 | Cancelación de tiquetes                    | Juan Esteban Bello| Laura Traslaviña |
+| 4 | Adicionar reglas de cancelación                     | Juan Esteban Bello| Laura Traslaviña |
+| 5 | Reprogramar vuelo                     | Juan Esteban Bello| Laura Traslaviña |
+| 6 | Disponibilidad y selección del asiento                     | Juan Esteban Bello| Laura Traslaviña |
 
 
 
@@ -22,12 +22,6 @@ Programa de una única aerolínea que tiene determinado número de vuelos entre 
 ### Requerimientos
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | La aplicación permitirá al usuario seleccionar el país al que quiera ir, hora y fecha a la que quiera viajar, y asiento que desee en el vuelo. Se deberá mostrar el costo total a pagar teniendo en cuenta los ítems anteriores.                      | Juan Esteban Bello| Laura Traslaviña |
-| RQ02 | El usuario podrá hacer registro de sus datos personales (nombre, cédula, teléfono, correo) para asociar estos datos a la información de la compra del tiquete registrada previamente y almacenarlo.                      | Juan Esteban Bello| Laura Traslaviña |
-| RQ03 | El usuario con el número de cédula que digitó al realizar la compra del vuelo, podrá cancelarlo y reprogramar uno nuevo (si así lo desea) generando un costo adicional. Se deberá digitar el motivo de la cancelación para dejar el reporte a la aerolínea.                       | Juan Esteban Bello| Laura Traslaviña |
-| RQ02 |                      | Juan Esteban Bello| Laura Traslaviña |
-
-
-
-
-
+| 1 | La aplicación permitirá al usuario seleccionar el país al que quiera ir, hora y fecha a la que quiera viajar, y asiento que desee en el vuelo. Se deberá mostrar el costo total a pagar teniendo en cuenta los ítems anteriores.                      | Juan Esteban Bello| Laura Traslaviña |
+| 2 | El usuario podrá hacer registro de sus datos personales (nombre, cédula, teléfono, correo) para asociar estos datos a la información de la compra del tiquete registrada previamente y almacenarlo.                      | Juan Esteban Bello| Laura Traslaviña |
+| 3 | El usuario con el número de la cédula que digitó al realizar la compra, podrá cancelar el vuelo y reprogramar uno nuevo (si así lo desea) generando un costo adicional. Al momento de cancelar se deberá digitar el respectivo motivo para que la aerolínea tenga el reporte.                       | Juan Esteban Bello| Laura Traslaviña |
