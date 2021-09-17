@@ -6,8 +6,8 @@ Programa de una única aerolínea que tiene determinado número de vuelos entre 
 
 
 ### Requisitos
-| Código| Descripción | Usuario Funcional | Desarrollador | 
-|-------------------------|--------------------------------|-------------------------|--------------------------------|  
+| Código| Descripción |
+|-------------------------|--------------------------------|
 | 1 | Registrar los datos personales del usuario (nombre, cédula, teléfono, correo).                     
 | 2 | Comprar tiquetes dependiendo de la disponibilidad de fechas y horas                    
 | 3 | Cancelación de tiquetes                    
