@@ -7,4 +7,4 @@
 | 4 | Adicionar reglas de cancelación                     
 | 5 | Reprogramar vuelo                     
 | 6 | Disponibilidad y selección del asiento
-| 7 | Listado de ciudades  
+| 7 | Listado de ciudades de destino
