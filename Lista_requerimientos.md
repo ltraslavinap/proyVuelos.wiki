@@ -1,0 +1,6 @@
+### Requerimientos
+| Código| Descripción | Usuario Funcional | Desarrollador | 
+|-------------------------|--------------------------------|-------------------------|--------------------------------|  
+| 1 | La aplicación permitirá al usuario seleccionar la ciudad a la que quiera ir, hora y fecha a la que quiera viajar, y asiento que desee en el vuelo. Se deberá mostrar el costo total a pagar teniendo en cuenta los ítems anteriores.                      | Juan Esteban Bello| Laura Traslaviña |
+| 2 | El usuario podrá hacer registro de sus datos personales (nombre, cédula, teléfono, correo) para asociar estos datos a la información de la compra del tiquete registrada previamente y almacenarlo. Se le mostrarán en una ventana unas reglas en el caso de que desee cancelar el vuelo después                      | Juan Esteban Bello| Laura Traslaviña |
+| 3 | El usuario con el número de la cédula que digitó al realizar la compra, podrá cancelar el vuelo y reprogramar uno nuevo (si así lo desea) generando un costo adicional. Al momento de cancelar se deberá digitar el respectivo motivo para que la aerolínea tenga el reporte.                       | Juan Esteban Bello| Laura Traslaviña |
