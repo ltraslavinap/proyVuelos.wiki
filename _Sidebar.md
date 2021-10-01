@@ -1,2 +1,2 @@
 # Proyecto
-* [Casos_de_uso](Casos de Uso)
+* [Casos de uso](Casos_de_Uso)
