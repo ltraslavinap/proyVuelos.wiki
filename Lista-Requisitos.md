@@ -1,4 +1,3 @@
-### Requisitos
 | Código| Descripción |
 |-------------------------|--------------------------------|
 | 1 | Registrar los datos personales del usuario (nombre, cédula, teléfono, correo).                     
