@@ -1,4 +1,3 @@
-### Casos de uso
 | Código | Nombre corto | Prioridad |
 |-------------------------|--------------------------------|--------------------------------|
 | [CU01](CU01) | Compra de tiquetes  | Alta |
