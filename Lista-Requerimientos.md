@@ -1,4 +1,3 @@
-### Requerimientos
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | 1 | La aplicación permitirá al usuario seleccionar la ciudad a la que quiera ir junto con la hora y fecha dependiendo de la disponibilidad que haya. Teniendo en cuenta de la temporada en la que se desee llevar a cabo el viaje y el destino se generarán valores que se irán sumando al valor total del tiquete para generar su compra. | Juan Esteban Bello| Laura Traslaviña |
