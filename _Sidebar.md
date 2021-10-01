@@ -1,2 +1,2 @@
 # Proyecto
-* [Listado de Requerimientos](Lista_requerimientos)
+* [Casos de uso](Casos_de_Uso)
