@@ -1,6 +1,6 @@
 | Código| Descripción |
 |-------------------------|--------------------------------|
-| 1 | Creación de cuenta para el usuario
+| 1 | Registro de una cuenta para el usuario y administrador
 | 2 |Registrar los datos personales del usuario (nombre, cédula, teléfono, correo).                     
 | 3 | Comprar tiquetes dependiendo de la disponibilidad de fechas y horas                    
 | 4 | Cancelación de tiquetes                    
