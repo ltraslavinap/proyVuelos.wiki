@@ -1,3 +1,4 @@
+## Listado de requerimientos
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | 1 | La aplicación permitirá al usuario seleccionar la ciudad a la que quiera ir junto con la hora y fecha dependiendo de la disponibilidad que haya. Teniendo en cuenta  la temporada en la que desee llevar a cabo el viaje y el destino se generarán valores que se irán sumando al valor total del tiquete para generar su compra. | Juan Esteban Bello| Laura Traslaviña |
@@ -8,3 +9,6 @@
 | 6 | El usuario con el número de la cédula que digitó al realizar la compra, podrá cancelar el vuelo. Al momento de cancelar se deberá digitar el respectivo motivo para que la aerolínea tenga el reporte. | Juan Esteban Bello| Laura Traslaviña |
 | 7 | Al momento de cancelar el usuario tendrá la opción de reprogramar un vuelo nuevo si así lo desea, no será un campo obligatorio pero estará disponible en el caso de que el cliente desee cambiar el destino o se haya equivocado en algún dato que no pueda ser modificable. | Juan Esteban Bello| Laura Traslaviña |
 | 8 | Después de confirmada la compra, el usuario tendrá una opción disponible en la que podrá descargar la información de su compra en formato PDF. | Juan Esteban Bello| Laura Traslaviña |
+
+## Requerimientos oficiales
+[REQUERIMIENTOS OFICIALES.pdf](https://github.com/ltraslavinap/proyVuelos/files/7272484/REQUERIMIENTOS.OFICIALES.pdf)
