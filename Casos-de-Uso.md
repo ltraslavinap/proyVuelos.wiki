@@ -18,3 +18,4 @@
 | [CU15](CU15) | Actualizar base de datos - Tabla vuelos | Alta |
 
 # Diagrama de casos de uso
+![usecase-diagram (1)](https://user-images.githubusercontent.com/90293510/135798796-1bce1984-4589-416c-bc33-c5db1e2a7412.jpeg)
