@@ -1,3 +1,4 @@
+# Listado casos de uso
 | Código | Nombre corto | Prioridad |
 |-------------------------|--------------------------------|--------------------------------|
 | [CU01](CU01) | Iniciar sesión cliente | Baja|
@@ -15,3 +16,5 @@
 | [CU13](CU13) | Actualizar base de datos - Tabla clientes | Alta |
 | [CU14](CU14) | Actualizar base de datos - Tabla tiquetes | Alta |
 | [CU15](CU15) | Actualizar base de datos - Tabla vuelos | Alta |
+
+# Diagrama de casos de uso
