@@ -9,8 +9,7 @@
 | [CUcl05](CUcl05) | Cancelar tiquetes | Alta |
 | [CUcl06](CUcl06) | Reprogramar tiquetes | Alta |
 | [CUcl07](CUcl07) | Actualizar base de datos - Tabla clientes | Alta |
-| [CUcl08](CUcl08) | Generar PDF de compra | Alta |
-| [CUcl09](CUcl09) | Actualizar base de datos - Tabla tiquetes | Alta |
+| [CUcl08](CUcl08) | Generar PDF de confirmación | Alta |
 
 ### Administrador
 | Código | Nombre corto | Prioridad |
@@ -20,7 +19,9 @@
 | [CUad03](CUad03) | Motivos cancelaciones | Alta |
 | [CUad04](CUad04) | Actualizar vuelos | Media |
 | [CUad05](CUad05) | Generar PDF de reporte | Media |
-| [CUad06](CUad06) | Actualizar base de datos - Tabla vuelos | Alta |
+| [CUad06](CUad06) | Actualizar base de datos - Tabla tiquetes | Alta |
+| [CUad07](CUad07) | Actualizar base de datos - Tabla motivos | Alta |
+| [CUad08](CUad08) | Actualizar base de datos - Tabla vuelos | Alta |
 
 ## Diagrama de casos de uso
 ![usecase-diagram](https://user-images.githubusercontent.com/90293510/135909538-fae334a7-be4b-411f-8257-3598d5047959.jpeg)
