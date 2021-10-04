@@ -2,7 +2,7 @@
 ### Cliente
 | Código | Nombre corto | Prioridad |
 |-------------------------|--------------------------------|--------------------------------|
-| [CUcl01](CUcl01) | Iniciar sesión cliente | Baja|
+| [CUcl01](CUcl01) | Iniciar sesión cliente | Baja |
 | [CUcl02](CUcl02) | Registrar cliente | Medio |
 | [CUcl03](CUcl03) | Editar perfil cliente | Medio |
 | [CUcl04](CUcl04) | Comprar tiquetes | Alta |
