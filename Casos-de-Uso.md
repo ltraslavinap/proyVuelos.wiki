@@ -23,4 +23,4 @@
 | [CUad06](CUad06) | Actualizar base de datos - Tabla vuelos | Alta |
 
 ## Diagrama de casos de uso
-![usecase-diagram (1)](https://user-images.githubusercontent.com/90293510/135798796-1bce1984-4589-416c-bc33-c5db1e2a7412.jpeg)
+![usecase-diagram](https://user-images.githubusercontent.com/90293510/135909538-fae334a7-be4b-411f-8257-3598d5047959.jpeg)
