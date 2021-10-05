@@ -3,7 +3,7 @@
 |-------------------------|--------------------------------|
 | Autor | Laura Traslaviña |
 | Nombre | Iniciar sesión cliente |
-| Descripción | El cliente podrá ingresar con un usuario y una contraseña si ya se ha registrado previamente. Al darle click en el botón "Iniciar Sesión" si la información ingresada es correcta lo redirigirá a la pantalla de administrar cliente. Si el usuario o la contraseña son incorrectos se mostrará un mensaje diciendo "Usuario o contraseña incorrectos. Verifique nuevamente" |
+| Descripción | El cliente podrá ingresar con un usuario y una contraseña si ya se ha registrado en la plataforma previamente. El usuario ingresará en los respectivos campos el usuario y contraseña que haya creado y se verificará si están correctos al darle click en el botón "Iniciar Sesión". Si la información ingresada es correcta lo redirigirá a la pantalla de administrar cliente si no se le mostrará un mensaje diciendo "Usuario o contraseña incorrectos. Verifique nuevamente" |
 | Datos entrada | Usuario del cliente, contraseña |
 | Datos salida | N/A |
 | Actor | Cliente |
