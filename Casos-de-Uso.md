@@ -24,4 +24,4 @@
 | [CUad08](CUad08) | Actualizar base de datos - Tabla vuelos | Alta |
 
 ## Diagrama de casos de uso
-![usecase-diagram](https://user-images.githubusercontent.com/90293510/135909538-fae334a7-be4b-411f-8257-3598d5047959.jpeg)
+![usecase-diagram (1)](https://user-images.githubusercontent.com/90293510/135953671-f2b89095-8f6d-4089-bcdf-422db35032cc.jpeg)
