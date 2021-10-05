@@ -15,7 +15,15 @@
 ## Flujo
 | Paso | Solución |
 |-------------------------|--------------------------------|
+|1. Ingresar usuario y contraseña |  |
+|2. Hacer click en "Iniciar sesión" | 3. Validar que los espacios no estén vacíos |
+|  |4. Validar que el cliente haya estado registrado previamente |
+|  |5. Redirigir a pantalla administrar cliente |
 
 ## Excepciones
 | Paso | Solución |
 |-------------------------|--------------------------------|
+| 3. Los datos son vacíos | 3.1. Mensaje en pantalla "Ingrese usuario y contraseña" |
+| | 3.2. Volver a la pantalla iniciar sesión cliente|
+| 4. El cliente no está registrado | 4.1. Mensaje en pantalla "Usuario no existe"
+| | 4.2. Volver a la pantalla iniciar sesión cliente|
