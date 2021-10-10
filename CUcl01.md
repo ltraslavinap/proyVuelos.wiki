@@ -7,7 +7,7 @@
 | Datos entrada | Usuario del cliente, contraseña |
 | Datos salida | N/A |
 | Actor | Cliente |
-| Requerimiento base |  |
+| Requerimiento base | RQ00 |
 | Precondiciones | Estar registrado en la base de datos de la aerolínea |
 | Postcondiciones | Regresa a la pantalla que lo invocó |
 | Mockup | ![Iniciar Sesión](https://user-images.githubusercontent.com/90293510/135953934-ca100ab1-3f11-4609-886a-3abb23c221b9.PNG) |
