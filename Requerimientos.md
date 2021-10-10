@@ -1,6 +1,7 @@
 ## Listado de requerimientos
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
+| 0 | El sistema permitirá al usuario ingresar a la plataforma poder acceder a los servicios de la aerolínea con un usuario y contraseña. Habrán dos tipos de perfil: uno para los clientes y otro para el administrador de la aerolínea  
 | 1 | La aplicación permitirá al usuario crear una cuenta en la que tendrá sus datos personales guardados como nombre, apellido, cédula, teléfono y correo. Adicionalmente crearán un nombre de usuario y contraseña con las cuales podrán tener acceso a la plataforma. | Juan Esteban Bello| Laura Traslaviña |
 | 2 | El administrador de la aerolínea tendrá una cuenta con un usuario y contraseña predeterminados.| Juan Esteban Bello| Laura Traslaviña |
 | 3 | El administrador tendrá acceso a una consulta de manera global de qué tantas compras y cancelaciones los clientes han realizado además de los motivos de las cancelaciones. Se podrán visualizar en tablas la cédula del cliente, el número de tiquete y el valor que se haya generado por comprar o anular el servicio. Se podrá visualizar también el recaudo total. | Juan Esteban Bello| Laura Traslaviña |
