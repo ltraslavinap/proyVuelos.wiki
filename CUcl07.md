@@ -1,8 +1,8 @@
 ## Identificación
 | Campo | Información |
 |-------------------------|--------------------------------|
-| Autor |  |
-| Nombre |  |
+| Autor | Laura Traslaviña Pinto |
+| Nombre | Reprogramar tiquetes |
 | Descripción |  |
 | Datos entrada |  |
 | Datos salida |  |
