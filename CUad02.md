@@ -23,3 +23,4 @@
 | Paso | Solución |
 |-------------------------|--------------------------------|
 |2. No hay compras nueva |2.1. No actualiza información en la tabla|
+| |2.2. Seguir en pantalla "Consultar compras"|
