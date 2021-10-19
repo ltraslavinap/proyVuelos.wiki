@@ -9,6 +9,7 @@
 | [CUcl05](CUcl05) | Comprar tiquetes | Alta |
 | [CUcl06](CUcl06) | Cancelar tiquetes | Alta |
 | [CUcl07](CUcl07) | Reprogramar tiquetes | Alta |
+| [CUcl08](CUcl08) | Eliminar cuenta | Alta |
 
 ### Administrador
 | Código | Nombre corto | Prioridad |
