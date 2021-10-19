@@ -3,7 +3,7 @@
 |-------------------------|--------------------------------|
 | Autor | Laura Traslaviña Pinto |
 | Nombre | Reprogramar tiquetes |
-| Descripción | El programa con el número de tiquete buscará el vuelo a reprogramar. Tendrá opción de modificar solamente la hora y la fecha. Si el tiquete se encuentra en estado cancelado no podrá reprogramar el tiquete.  |
+| Descripción | El programa con el número de tiquete buscará el vuelo a reprogramar. Tendrá opción de modificar solamente la hora y la fecha. Si el tiquete se encuentra en estado cancelado no podrá reprogramar el tiquete. Se descargará un archivo PDF cuando se confirme la modificación de la información del vuelo|
 | Datos entrada | Número de tiquete, hora, fecha |
 | Datos salida | N/A |
 | Actor | Cliente |
@@ -24,6 +24,7 @@
 |8. Hacer click en "Aceptar"|9. Validar que el espacio no esté vacío|
 | |10. Actualizar y guardar la nueva información la base de datos|
 | |11. Mostrar en pantalla de confirmación "Tiquete reprogramado"|
+|12. Hacer click en "Aceptar"|13. Descargar archivo PDF con información del vuelo|
 
 
 ## Excepciones
