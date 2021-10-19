@@ -15,15 +15,14 @@
 | Código | Nombre corto | Prioridad |
 |-------------------------|--------------------------------|--------------------------------|
 | [CUad01](CUad01) | Iniciar sesión administrador | Baja |
-| [CUad02](CUad02) | Consultar compras | Media |
-| [CUad03](CUad03) | Consultar cancelaciones | Media |
-| [CUad04](CUad04) | Motivos cancelaciones | Alta |
-| [CUad05](CUad05) | Administrar vuelos | Alta |
-| [CUad06](CUad06) | Crear vuelo | Alta |
-| [CUad07](CUad07) | Modificar vuelo | Alta |
-| [CUad08](CUad08) | Eliminar vuelo | Alta |
-| [CUad09](CUad09) | Generar tiquetes | Alta |
-| [CUad10](CUad10) | Cancelar tiquetes | Alta |
+| [CUad02](CUad02) | Consultar compras/cancelaciones  | Media |
+| [CUad03](CUad03) | Motivos cancelaciones | Alta |
+| [CUad04](CUad04) | Administrar vuelos | Alta |
+| [CUad05](CUad05) | Crear vuelo | Alta |
+| [CUad06](CUad06) | Modificar vuelo | Alta |
+| [CUad07](CUad07) | Eliminar vuelo | Alta |
+| [CUad08](CUad08) | Generar tiquetes | Alta |
+| [CUad09](CUad09) | Cancelar tiquetes | Alta |
 
 ## Diagrama de casos de uso
-![usecase-diagram](https://user-images.githubusercontent.com/90293510/137823717-ea50c196-24e5-4aea-817d-b1442c39cd13.jpeg)
+![usecase-diagram (2)](https://user-images.githubusercontent.com/90293510/137995918-42b1ce54-8fc7-4ca1-8c35-19085e8f9e11.jpeg)
