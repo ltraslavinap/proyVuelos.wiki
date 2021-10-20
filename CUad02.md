@@ -2,10 +2,10 @@
 | Campo | Información |
 |-------------------------|--------------------------------|
 | Autor | Laura Traslaviña |
-| Nombre | Consultar compras |
-| Descripción | El administrador tendrá acceso a una tabla en la que podrá visualizar la compra de boletos realizadas por todos los clientes hasta el momento. En la tabla se registrarán datos como: cédula del cliente que adquirió el tiquete, el número de tiquete, el consecutivo del vuelo y el valor total que tuvo que pagar. Podrá descargar el reporte de tiquetes comprados en un archivo PDF y podrá actualizar los datos de la tabla. |
+| Nombre | Consultar compras/cancelaciones |
+| Descripción | El administrador tendrá acceso a una tabla en la que podrá visualizar los registros de compras y cancelaciones que se han registrado hasta el momento. En la tabla se registrarán datos como: cédula del cliente que adquirió el tiquete, el número de tiquete, el consecutivo del vuelo, el estado de la compra (si está vigente o cancelada) y el valor total que tuvo que pagar. Podrá descargar en un archivo PDF el reporte de los datos que hay en la tabla y podrá actualizar los datos para que sigan apareciendo en la tabla. |
 | Datos entrada | N/A |
-| Datos salida | cédula del cliente, número de tiquete, consecutivo del vuelo, valor total |
+| Datos salida | cédula del cliente, número de tiquete, consecutivo del vuelo, estado de la compra, valor total |
 | Actor | Administrador |
 | Requerimiento base | RQ10 |
 | Precondiciones | Tener la lista de las compras registradas |
