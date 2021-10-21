@@ -17,7 +17,7 @@
 |-------------------------|--------------------------------|
 |1. Hacer click en "Actualizar"|2. Validar en la base de datos si hay compras nuevas|
 | |3. Mostrar los nuevos datos a la tabla|
-|4. Hacer click en "Descargar en PDF" |5. Descargar archivo con información del vuelo
+|4. Hacer click en "Descargar en PDF" |5. Descargar archivo con información del vuelo|
 
 ## Excepciones
 | Paso | Solución |
