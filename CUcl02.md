@@ -10,7 +10,7 @@
 | Requerimiento base | RQ04 |
 | Precondiciones | N/A |
 | Postcondiciones | N/A |
-| Mockup | ![Página principal](https://user-images.githubusercontent.com/90293510/137816476-eec00475-b41d-41db-9ead-4c14b1b39a87.PNG) |
+| Mockup | ![Administrar vuelos](https://user-images.githubusercontent.com/90293510/138372975-e3a36f11-6b03-47ee-9226-8b778d79f72f.PNG)|
 
 ## Flujo
 | Opción | Solución |
