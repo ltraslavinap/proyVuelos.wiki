@@ -15,20 +15,10 @@
 ## Flujo
 | Paso | Solución |
 |-------------------------|--------------------------------|
-|1. Hacer click en "Crear vuelo"| 1.1. Redirigir a la pantalla "Comprar tiquetes"|
-|2. Hacer click en "Cancelar tiquetes"| 2.1. Redirigir a la pantalla "Cancelar tiquetes"|
-|3. Hacer click en "Reprogramar tiquetes"|3.1. Redirigir a la pantalla de "Reprogramar tiquetes"|
-|4. Hacer click en "Editar perfil"|4.1. Redirigir a la pantalla de "Editar perfil"|
-|5. Hacer click en "Eliminar cuenta"|5.1. Mensaje en pantalla "¿Está seguro que desea eliminar su cuenta?"|
-| |5.2. Hacer click en "Sí"|
-| |5.2.1. Mensaje en pantalla "Cuenta eliminada"|
-| |5.3. Hacer click en "No"|
-| |5.3.1 Redirigir a pantalla "	Administrar cliente"|
-|6. Hacer click en "Cerrar sesión"|6.1. Redirigir a pantalla "Iniciar sesión cliente"|
+|1. Hacer click en "Comprar tiquetes"| 1.1. Redirigir a la pantalla "Crear vuelo"|
+|2. Hacer click en "Modificar vuelo"| 2.1. Redirigir a la pantalla "Modificar vuelo"|
+|3. Hacer click en "Eliminar vuelo"|3.1. Redirigir a la pantalla de "Eliminar vuelo"|
 
 ## Excepciones
 | Paso | Solución |
 |-------------------------|--------------------------------|
-|1. Hacer click en "Comprar tiquetes"| 1.1. Redirigir a la pantalla "Crear vuelo"|
-|2. Hacer click en "Modificar vuelo"| 2.1. Redirigir a la pantalla "Modificar vuelo"|
-|3. Hacer click en "Eliminar vuelo"|3.1. Redirigir a la pantalla de "Eliminar vuelo"|
