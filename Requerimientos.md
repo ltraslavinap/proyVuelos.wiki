@@ -14,6 +14,7 @@
 | RQ10 | El administrador podrá crear, modificar y eliminar vuelos que estarán habilitados para que los clientes puedan visualizarlos y generas las respectivas compras, dependiendo de cómo el administrador decida cuadrar los vuelos. | Juan Esteban Bello| Laura Traslaviña |
 | RQ11 | El administrador determinará la ciudad, fecha, hora y valor del vuelo respectivo que quiera crear y que quede visible para los usuarios generando un número consecutivo por cada vuelo que se genere. Asi mismo cualquier cambio que se presenté podrá modificarlo o eliminarlo, sea el caso. | Juan Esteban Bello| Laura Traslaviña |
 | RQ12 | Se podrá modificar la información del vuelo ingresando el número consecutivo que se generó al momento de crearlo. En el momento de verificar que existe puede modificar cualquier dato como: ciudad, fecha, hora y valor. | Juan Esteban Bello| Laura Traslaviña |
+| RQ13 | El administrador podrá cancelar los vuelos que haya creado ingresando el número de vuelo respectivo al momento de crearlo. | Juan Esteban Bello| Laura Traslaviña |
 
 
 
