@@ -7,7 +7,7 @@
 | Datos entrada | N/A |
 | Datos salida | N/A |
 | Actor | Cliente |
-| Requerimiento base | RQ02 |
+| Requerimiento base | RQ01 |
 | Precondiciones | N/A |
 | Postcondiciones | N/A |
 | Mockup | ![Página principal](https://user-images.githubusercontent.com/90293510/138373089-869d9260-060c-4542-a603-3225b211c70d.PNG) |
