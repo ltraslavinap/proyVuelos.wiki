@@ -7,7 +7,7 @@
 | Datos entrada | Número de tiquete, hora, fecha |
 | Datos salida | N/A |
 | Actor | Cliente |
-| Requerimiento base |  |
+| Requerimiento base | RQ06 |
 | Precondiciones | El tiquete tiene que estar registrado en la base de datos |
 | Postcondiciones | N/A |
 | Mockup | ![Reprogramar](https://user-images.githubusercontent.com/90293510/137820455-9468d2f1-1499-4060-91b9-33da06cacb4b.PNG) ![Confirmacion reprogramacion](https://user-images.githubusercontent.com/90293510/137820649-0df52bdb-1511-445a-b0ee-c4af1b757afe.PNG) |
