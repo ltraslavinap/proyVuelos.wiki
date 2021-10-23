@@ -7,7 +7,7 @@
 | Datos entrada | ciudad, fecha, hora, valor|
 | Datos salida | N/A |
 | Actor | Administrador |
-| Requerimiento base | |
+| Requerimiento base | RQ12 |
 | Precondiciones | Cargar la  información del vuelo creado|
 | Postcondiciones | Regresar a la pantalla que lo invocó |
 | Mockup | ![Modificar vuelo](https://user-images.githubusercontent.com/90293510/138385254-abe725c7-e35c-42f5-af5d-f68002ba8fd9.PNG) |
