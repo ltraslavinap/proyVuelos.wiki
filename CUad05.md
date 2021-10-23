@@ -7,9 +7,9 @@
 | Datos entrada | ciudad, fecha, hora, costos |
 | Datos salida | N/A |
 | Actor | Administrador |
-| Requerimiento base | |
-| Precondiciones | |
-| Postcondiciones |  |
+| Requerimiento base | RQ11 |
+| Precondiciones | N/A|
+| Postcondiciones | Regresar a la pantalla que lo invocó |
 | Mockup | ![Crear vuelo](https://user-images.githubusercontent.com/90293510/138379229-a6f137cf-5efe-444d-8f16-d91652e27224.PNG) |
 
 ## Flujo
