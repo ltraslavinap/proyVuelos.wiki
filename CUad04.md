@@ -7,7 +7,7 @@
 | Datos entrada | N/A |
 | Datos salida | N/A |
 | Actor | Administrador |
-| Requerimiento base | |
+| Requerimiento base | RQ10 |
 | Precondiciones | Haber ingresado a la sesión de administrador |
 | Postcondiciones | Regresar a la pantalla que lo invocó |
 | Mockup | ![Administrar vuelos](https://user-images.githubusercontent.com/90293510/138372975-e3a36f11-6b03-47ee-9226-8b778d79f72f.PNG) |
