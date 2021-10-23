@@ -7,7 +7,7 @@
 | Datos entrada | Ciudad de destino, hora, fecha,  |
 | Datos salida | Número de tiquete  |
 | Actor | Cliente |
-| Requerimiento base | RQ06 |
+| Requerimiento base | RQ04 |
 | Precondiciones | Cargar listado de ciudades, disponibilidad de asientos |
 | Postcondiciones | N/A |
 | Mockup | ![Compra tiquetes](https://user-images.githubusercontent.com/90293510/137837543-8db3413e-1b1b-42ad-86dd-840f5b00dc19.PNG) ![Confirmacion compra](https://user-images.githubusercontent.com/90293510/137834486-ead999fe-2814-4301-83c2-ef75330f7ea8.PNG) |
