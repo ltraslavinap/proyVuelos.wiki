@@ -7,7 +7,7 @@
 | Datos entrada | N/A |
 | Datos salida | cédula, número de tiquete, motivo de cancelación|
 | Actor | Administrador |
-| Requerimiento base | |
+| Requerimiento base | RQ09|
 | Precondiciones | Cargar los motivos de cancelaciones registrados por los clientes |
 | Postcondiciones | Regresar a la pantalla que lo invocó |
 | Mockup | ![Motivo cancelaciones](https://user-images.githubusercontent.com/90293510/138362791-26759911-8dde-454d-a651-f8500d52ddb3.PNG)|
