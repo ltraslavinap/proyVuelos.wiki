@@ -7,7 +7,7 @@
 | Datos entrada | Número de tiquete, motivo cancelación |
 | Datos salida | N/A |
 | Actor | Cliente  |
-| Requerimiento base | RQ09 |
+| Requerimiento base | RQ05 |
 | Precondiciones | Haber registrado una compra |
 | Postcondiciones | Regresa a la pantalla que lo invocó |
 | Mockup | ![Cancelación](https://user-images.githubusercontent.com/90293510/136878996-a667db21-38f0-495f-870a-101ade5ebcf4.PNG) ![Pregunta cancelación](https://user-images.githubusercontent.com/90293510/136869109-c236160f-344c-4215-bc9a-ba1dcab6d6e7.PNG) ![Cancelación correctamente](https://user-images.githubusercontent.com/90293510/136869122-a4afbc12-9e2c-471b-8a0e-e68f3574118d.PNG) |
