@@ -7,7 +7,7 @@
 | Datos entrada | Nombre, apellido, cédula, teléfono, correo, usuario, contraseña |
 | Datos salida | N/A |
 | Actor | Cliente |
-| Requerimiento base | RQ01 |
+| Requerimiento base | RQ02 |
 | Precondiciones | Todos los espacios deben estar digitados |
 | Postcondiciones |  |
 | Mockup | ![Registro](https://user-images.githubusercontent.com/90293510/135959764-57ce86cd-8fce-4edb-9ba2-53aeed4dca23.PNG) ![Registro correctamente](https://user-images.githubusercontent.com/90293510/135959771-f634dfb9-974d-4a9a-a9d1-85d068128970.PNG) |
