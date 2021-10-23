@@ -7,7 +7,7 @@
 | Datos entrada | N/A |
 | Datos salida | cédula del cliente, número de tiquete, consecutivo del vuelo, estado de la compra, valor total |
 | Actor | Administrador |
-| Requerimiento base | RQ10 |
+| Requerimiento base | RQ08 |
 | Precondiciones | Tener la lista de las compras registradas |
 | Postcondiciones | Regresar a la pantalla que lo invocó|
 | Mockup | ![Consulta compras](https://user-images.githubusercontent.com/90293510/137963739-4ea8fb06-b4ac-421a-b643-c625ca9bfaf3.PNG) |
