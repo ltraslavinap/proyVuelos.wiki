@@ -21,7 +21,6 @@
 | [CUad05](CUad05) | Crear vuelo | Alta |
 | [CUad06](CUad06) | Modificar vuelo | Alta |
 | [CUad07](CUad07) | Eliminar vuelo | Alta |
-| [CUad08](CUad08) | Cancelar tiquetes | Alta |
 
 ## Diagrama de casos de uso
 ![usecase-diagram (2)](https://user-images.githubusercontent.com/90293510/137995918-42b1ce54-8fc7-4ca1-8c35-19085e8f9e11.jpeg)
