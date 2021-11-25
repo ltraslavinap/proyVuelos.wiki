@@ -1,8 +1,7 @@
 ## Listado de requerimientos
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ00 | El sistema permitirá al usuario ingresar a la plataforma poder acceder a los servicios de la aerolínea con un usuario y contraseña. Habrán dos tipos de perfil: uno para los clientes y otro para el administrador de la aerolínea. El administrador de la aerolínea tendrá una cuenta con un usuario y contraseña predeterminados.| Juan Esteban Bello| Laura Traslaviña |
-| RQ01| En la cuenta del cliente tendrá disponible las opciones para comprar, cancelar, editar su perfil, eliminar cuenta y cerrar sesión. | Juan Esteban Bello| Laura Traslaviña |
+| RQ01 | El sistema permitirá al usuario ingresar a la plataforma poder acceder a los servicios de la aerolínea con un usuario y contraseña. Habrán dos tipos de perfil: uno para los clientes y otro para el administrador de la aerolínea. El administrador de la aerolínea tendrá una cuenta con un usuario y contraseña predeterminados.| Juan Esteban Bello| Laura Traslaviña |
 | RQ02 | La aplicación permitirá al usuario crear una cuenta en la que tendrá sus datos personales guardados como nombre, apellido, cédula y teléfono. También registrará un correo y una clave con las cuales podrán tener acceso a la plataforma. | Juan Esteban Bello| Laura Traslaviña |
 | RQ03 | El cliente podrá editar sus datos personales en caso de haber tenido algún tipo de cambio en ellas para ajustarlos a la información que va a tener el tiquete al hacer la compra. | Juan Esteban Bello| Laura Traslaviña |
 | RQ04 | La aplicación permitirá al usuario realizar la compra de un tiquete seleccionado la ciudad de salida y llegada de su vuelo junto con la hora y fecha dependiendo de la disponibilidad que haya, también podrá escoger el tipo de asiento. | Juan Esteban Bello| Laura Traslaviña |
