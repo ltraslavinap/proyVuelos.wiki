@@ -1,1 +1,1 @@
-![Diagrama de clases](https://user-images.githubusercontent.com/90293510/138981525-6538b205-c11c-4cc7-896a-0e90257ee3bf.PNG)
+![Diagrama de clases](https://user-images.githubusercontent.com/90293510/143498721-4c4c78e6-993d-4d05-badb-900223af2c57.PNG)
