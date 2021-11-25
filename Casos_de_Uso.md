@@ -13,4 +13,4 @@
 | [CU09](CU09) | Motivos cancelaciones PENDIENTE| Alta | 
 
 ## Diagrama de casos de uso
-![Casos de uso](https://user-images.githubusercontent.com/90293510/143372366-fba74c10-e196-455f-aae3-3168e7621c7a.PNG)
+![image](https://user-images.githubusercontent.com/90293510/143502444-dfd61ca5-7731-4169-86d4-f08a216363dc.png)
