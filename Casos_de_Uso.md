@@ -6,7 +6,7 @@
 | [CU02](CU02) | Registrar cliente | Medio |
 | [CU03](CU03) | Editar perfil cliente PENDIENTE| Medio |
 | [CU04](CU04) | Comprar tiquetes | Alta |
-| [CU05](CU05) | Cancelar tiquetes | Alta |
+| [CU05](CU05) | Cancelar tiquetes PENDIENTE| Alta |
 | [CU06](CU06) | Eliminar cuenta | Alta |
 | [CU07](CU07) | Crear vuelo | Alta |
 | [CU08](CU08) | Modificar vuelo | Alta |
