@@ -15,4 +15,4 @@
 
 
 ## Requerimientos oficiales
-[REQUERIMIENTOS OFICIALES.pdf](https://github.com/ltraslavinap/proyVuelos/files/7272484/REQUERIMIENTOS.OFICIALES.pdf)
+[REQUERIMIENTOS OFICIALES.pdf](https://github.com/ltraslavinap/proyVuelos/files/7605368/REQUERIMIENTOS.OFICIALES.pdf)
