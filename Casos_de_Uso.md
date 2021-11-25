@@ -11,7 +11,7 @@
 | [CU07](CU07) | Crear vuelo | Alta |
 | [CU08](CU08) | Modificar vuelo | Alta |
 | [CU09](CU09) | Eliminar vuelo | Alta |
-| [CU10](CU10) | Motivos cancelaciones | Alta | PENDIENTE
+| [CU10](CU10) | Motivos cancelaciones PENDIENTE| Alta | 
 
 ## Diagrama de casos de uso
-![usecase-diagram (2)](https://user-images.githubusercontent.com/90293510/137995918-42b1ce54-8fc7-4ca1-8c35-19085e8f9e11.jpeg)
+![Casos de uso](https://user-images.githubusercontent.com/90293510/143372366-fba74c10-e196-455f-aae3-3168e7621c7a.PNG)
